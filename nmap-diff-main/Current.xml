@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sV -T4 192.0.2.0/24 -oX current.xml" version="7.94">
+  <host starttime="1765346400" endtime="1765346415">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.1" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="router.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+    </ports>
+  </host>
+  <host starttime="1765346416" endtime="1765346428">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.25" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="host-a.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.1"/>
+      </port>
+    </ports>
+  </host>
+  <host starttime="1765346429" endtime="1765346442">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.77" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="sensor.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+      <port protocol="tcp" portid="9090">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sV -T4 192.0.2.0/24 -oX baseline.xml" version="7.94">
+  <host starttime="1765260000" endtime="1765260015">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.1" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="router.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+    </ports>
+  </host>
+  <host starttime="1765260016" endtime="1765260028">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.25" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="host-a.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+      <port protocol="tcp" portid="8080">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+    </ports>
+  </host>
+  <host starttime="1765260029" endtime="1765260040">
+    <status state="up" reason="arp-response"/>
+    <address addr="192.0.2.50" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="host-b.example.test" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="445">
+        <state state="open" reason="syn-ack"/>
+        <service name="example-service" product="Example Service" version="1.0"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>
